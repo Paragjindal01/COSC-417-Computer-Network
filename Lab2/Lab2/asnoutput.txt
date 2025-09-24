@@ -1,0 +1,203 @@
+COSC 417 Lab 2 - ASN lookup output
+
+========================================================================
+Target: 8.8.8.8
+Hops found: 8
+174.4.64.1 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+64.59.170.97 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.253.93 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.254.209 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.253 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.233 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.70.106 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+8.8.8.8 | ASN: 15169 | GOOGLE, US | prefix: None | country: US
+
+========================================================================
+Target: 8.8.4.4
+Hops found: 7
+174.4.64.1 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+64.59.170.97 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.253.93 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.254.209 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.253 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.70.106 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+8.8.4.4 | ASN: 15169 | GOOGLE, US | prefix: None | country: US
+
+========================================================================
+Target: 1.1.1.1
+Hops found: 7
+174.4.64.1 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+64.59.170.97 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.253.93 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.254.209 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.253 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.65.154 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+1.1.1.1 | ASN: 13335 | CLOUDFLARENET, US | prefix: None | country: AU
+
+========================================================================
+Target: 1.0.0.1
+Hops found: 8
+174.4.64.1 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+64.59.170.97 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.253.93 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.254.209 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.253 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.233 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+162.158.144.4 | ASN: 13335 | CLOUDFLARENET, US | prefix: None | country: US
+1.0.0.1 | ASN: 13335 | CLOUDFLARENET, US | prefix: None | country: AU
+
+========================================================================
+Target: 208.67.222.222
+Traceroute failed or no output.
+
+========================================================================
+Target: 208.67.220.220
+Traceroute failed or no output.
+
+========================================================================
+Target: 132.163.96.1
+Traceroute failed or no output.
+
+========================================================================
+Target: 167.40.79.24
+Traceroute failed or no output.
+
+========================================================================
+Target: 198.41.0.4
+Traceroute failed or no output.
+
+========================================================================
+Target: 199.9.14.201
+Hops found: 18
+174.4.64.1 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+64.59.170.97 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.253.93 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.254.209 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.253 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.233 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.70.106 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.64.81 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+206.81.80.77 | ASN: NA | NA | prefix: None | country: US
+163.253.1.162 | ASN: NA | NA | prefix: None | country: US
+163.253.2.166 | ASN: NA | NA | prefix: None | country: US
+163.253.1.193 | ASN: NA | NA | prefix: None | country: US
+163.253.1.23 | ASN: NA | NA | prefix: None | country: US
+163.253.1.194 | ASN: NA | NA | prefix: None | country: US
+64.57.20.83 | ASN: 11164 | INTERNET2-I2PX, US | prefix: None | country: US
+130.152.185.10 | ASN: 567 | ASN-LNET-AS, US | prefix: None | country: US
+130.152.181.179 | ASN: 226 | LOS-NETTOS-AS, US | prefix: None | country: US
+206.117.5.21 | ASN: 226 | LOS-NETTOS-AS, US | prefix: None | country: US
+
+========================================================================
+Target: 192.33.4.12
+Hops found: 10
+174.4.64.1 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+64.59.170.97 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.253.93 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.254.209 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.78.41 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.71.118 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.65.18 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+154.54.45.17 | ASN: 174 | COGENT-174, US | prefix: None | country: US
+154.54.85.118 | ASN: 174 | COGENT-174, US | prefix: None | country: US
+192.33.4.12 | ASN: 2149 | COGENT-2149, US | prefix: None | country: US
+
+========================================================================
+Target: 199.7.91.13
+Hops found: 10
+174.4.64.1 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+64.59.170.97 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.253.93 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.254.209 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.253 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.233 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.70.106 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.64.81 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+206.81.80.80 | ASN: NA | NA | prefix: None | country: US
+199.7.91.13 | ASN: 10886 | MAX-GIGAPOP, US | prefix: None | country: US
+
+========================================================================
+Target: 192.203.230.10
+Traceroute failed or no output.
+
+========================================================================
+Target: 192.5.5.241
+Traceroute failed or no output.
+
+========================================================================
+Target: 192.112.36.4
+Traceroute failed or no output.
+
+========================================================================
+Target: 198.97.190.53
+Hops found: 11
+174.4.64.1 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+64.59.170.97 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.253.93 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.254.209 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.253 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.233 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.70.106 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.64.81 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+209.120.141.209 | ASN: 3257 | GTT-BACKBONE GTT, US | prefix: None | country: US
+213.200.127.114 | ASN: 3257 | GTT-BACKBONE GTT, US | prefix: None | country: US
+198.97.190.53 | ASN: 1508 | DNIC-AS-01508, US | prefix: None | country: US
+
+========================================================================
+Target: 192.36.148.17
+Hops found: 13
+174.4.64.1 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+64.59.170.97 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.253.93 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.254.209 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.253 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.233 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.70.106 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.64.81 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+206.81.80.237 | ASN: NA | NA | prefix: None | country: US
+58.138.88.133 | ASN: 2497 | IIJ Internet Initiative Japan Inc., JP | prefix: None | country: JP
+58.138.102.206 | ASN: 2497 | IIJ Internet Initiative Japan Inc., JP | prefix: None | country: JP
+202.249.2.179 | ASN: 2500 | WIDE-BB WIDE Project, JP | prefix: None | country: JP
+202.249.2.179 | ASN: 2500 | WIDE-BB WIDE Project, JP | prefix: None | country: JP
+
+========================================================================
+Target: 192.58.128.30
+Traceroute failed or no output.
+
+========================================================================
+Target: 193.0.14.129
+Hops found: 14
+174.4.64.1 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+64.59.170.97 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.253.93 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.254.209 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.253 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.69.90 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.65.154 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+206.41.104.27 | ASN: NA | NA | prefix: None | country: CA
+184.104.189.137 | ASN: 6939 | HURRICANE, US | prefix: None | country: US
+184.105.64.86 | ASN: 6939 | HURRICANE, US | prefix: None | country: US
+184.104.199.202 | ASN: 6939 | HURRICANE, US | prefix: None | country: US
+184.105.81.150 | ASN: 6939 | HURRICANE, US | prefix: None | country: US
+184.104.197.215 | ASN: 6939 | HURRICANE, US | prefix: None | country: US
+193.0.14.129 | ASN: 25152 | K-ROOT-SERVER Reseaux IP Europeens Network Coordination Centre RIPE NCC, NL | prefix: None | country: NL
+
+========================================================================
+Target: 199.7.83.42
+Hops found: 15
+174.4.64.1 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+64.59.170.97 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.253.93 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+24.83.254.209 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.253 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.72.233 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+66.163.69.90 | ASN: 6327 | SHAW, CA | prefix: None | country: CA
+206.41.104.27 | ASN: NA | NA | prefix: None | country: CA
+206.41.104.27 | ASN: NA | NA | prefix: None | country: CA
+184.104.195.13 | ASN: 6939 | HURRICANE, US | prefix: None | country: US
+184.104.188.66 | ASN: 6939 | HURRICANE, US | prefix: None | country: US
+184.104.188.66 | ASN: 6939 | HURRICANE, US | prefix: None | country: US
+206.51.40.32 | ASN: NA | NA | prefix: None | country: US
+206.51.40.32 | ASN: NA | NA | prefix: None | country: US
+199.7.83.42 | ASN: 20144 | IMRS, US | prefix: None | country: US
+
